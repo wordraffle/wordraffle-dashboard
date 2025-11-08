@@ -1,0 +1,5 @@
+{
+  "name": "Word Raffle x Drug Policy Australia",
+  "description": "A minimal two-page web app for Word Raffle. The homepage introduces the raffle and links to the wellness draw page, which contains details on how to play, the prize, and FAQs.",
+  "requestFramePermissions": []
+}
